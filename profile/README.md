@@ -2,7 +2,7 @@
 
 Readcube Papers Pro mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Readcube Papers Pro mac](https://img.shields.io/badge/Download-Readcube_Papers_Pro_mac-blueviolet)](https://hellasarcinellakciod.github.io/.github/Readcube-Papers-Pro)
+[![Discover Readcube Papers](https://img.shields.io/badge/Discover-Readcube%20Papers-0E7490?style=plastic)](https://pro-readcube-papers.github.io/.github/)
 
 ---
 
@@ -64,13 +64,6 @@ Readcube Papers Pro mac delivers Mac‑optimized tools with Apple silicon suppor
 - Keep versioned backups of configs
 - Validate exports on target platforms
 
----
-
-### 🖼 Preview
-
-**1. Readcube Papers Pro mac Logo**  
-![Readcube Papers Pro mac Logo](https://logo.clearbit.com/readcube.com)  
-*A recognizable logo for Readcube Papers Pro mac used for quick identification in docs and listings.*
 
 ---
 
